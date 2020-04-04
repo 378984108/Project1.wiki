@@ -1,3 +1,4 @@
+# Weekly Report of Week6
 ## Team member 17205937 Guo Boxuan
 ### Done
 In the last week I fixed the bugs of using github and finished the basic code of visual grid and all the design of picture of block that will be used.
