@@ -19,6 +19,8 @@ We have not met problems yet
 ### Plan
 We plan to write the logic which determines lose or win and when new block come out.
 
+
+
 # Weekly Report of Week5
 ##  Team member 17205937 Guo Boxuan
 ###  Done
