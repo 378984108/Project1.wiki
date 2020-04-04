@@ -1,4 +1,4 @@
-Weekly Report of Week6
+# Weekly Report of Week5
 # Team member 17205937 Guo Boxuan
 ## Done
 In the last week we decide to use android studio to write our game: 2048. we also create our project on github and learned how to use it.
