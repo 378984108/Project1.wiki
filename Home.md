@@ -1,3 +1,21 @@
+# Weekly Report of Week8
+## Team member 17205937 Guo Boxuan
+### Done
+In the last week, my work is to make numbers in 2D array can correctly showed on the correct location. When player slide the screen, the numbers' location will change and I successfully refresh the screen. I located each number by its coordinate in our 2D array, so that when the 2D array changed, numbers will change also.
+### Problems
+We want to add animation in our game when a new number came out, and when two numbers were merge. But we do not know how to add an animation to a bitmap because we use bitmap to store out Image.
+### Plan
+We plan to finish the judge method which is used to judge whether the game is over. Also we plan to add another game model such as endless model which allows players can merge biggger number. We will also try to learn how to add animation in our game.
+
+## Team member 17205960 Ma Ting
+### Done
+In the last week, my work is to finish merge method. When players slide the screen, this method will judge how to merge same numbers, and how to move all numbers on screen. The biggest bug I fixed is recorded in Issues. This method need to solve many problems. For example, when 2.2.2.2 is in the same line, when slide to left, we want 4.4 instead of 2.4.2 and 8.
+### Problems
+We want to add animation in our game when a new number came out, and when two numbers were merge. But we do not know how to add an animation to a bitmap because we use bitmap to store out Image.
+### Plan
+We plan to finish the judge method which is used to judge whether the game is over. Also we plan to add another game model such as endless model which allows players can merge biggger number. We will also try to learn how to add animation in our game.
+
+
 # Weekly Report of Week7
 ## Team member 17205937 Guo Boxuan
 ### Done
