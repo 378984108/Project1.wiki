@@ -1,3 +1,26 @@
+# Weekly Report of Week10
+week10 is holiday and we all have holiday plan so we do not have time to do this project.
+### Plan
+add animation and score system, score system should can calculate the score of the player and if possible, it should store them so that players can check their highest score in the past.
+
+# Weekly Report of Week9
+## Team member 17205937 Guo Boxuan
+### Done
+In the last week, I add the judge game over method. When user merged an 2048, a win dialog will come out, and user can choose play the game again or exit our game. When the diagram is filled with numbers and no operate can be done next, a fail dialog will come out, similarly, users can choose start a new game or exit the game. I also tried to add animation on our game, but it still have problems.
+### Problems
+We still do not know how to add animation, we have two plan now, but neither of them have been done.
+### Plan
+add animation and score system, score system should can calculate the score of the player and if possible, it should store them so that players can check their highest score in the past.
+
+## Team member 17205960 Ma Ting
+### Done
+In the last week, my work is to complete the add number method and make it more interesting. Now our game will not only add 2 in the diagram but also add 4. The rate should be 4:1. That means there are 20% probability add a 4. What is more, I change the condition of add numbers. Now only after there are numbers merged or moved, a new number will come out. I tried another method to add animation. I want to interruput the move method to make it looks like an animation. Because at the start time, we made some mistakes and it will be hard for us to add animation normally.
+### Problems
+We still do not know how to add animation, we have two plan now, but neither of them have been done.
+### Plan
+add animation and score system, score system should can calculate the score of the player and if possible, it should store them so that players can check their highest score in the past.
+
+
 # Weekly Report of Week8
 ## Team member 17205937 Guo Boxuan
 ### Done
