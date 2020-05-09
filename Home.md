@@ -7,7 +7,7 @@ We've discussed, we decided that we do it on two ways. I'll do it on the basis o
 
 ## Team member 17205960 Ma Ting
 ### Done
-We developed the score board which can caculate the score and store the socre inside the database. Now score board is achieved and the game is more competitve.
+We developed the score board which can caculate the score and store the socre inside the database. Now score board is achieved and the game is more competitve. In our logical design, every time two blocks collide, the method of adding score will be called. Collides of block 2 will score 2, collides of block 4 will score 4, collides of block 8 will score 8 and so on.
 
 ### Plan
 I will try to break the slide movement into parts. In my opinion, if I can make the moving into parts and the parts can transmit in a few milliseconds so that we can make it looks like an animation.
