@@ -1,9 +1,9 @@
 # Weekly Report of Week11
 ## Team member 17205937 Guo Boxuan
 ### Done & Problem
-In the last week, a new animation method was developed but a technical problem came out which was animation will not end the loop, once the dialog came out the app will crush.
+In the last week, a new animation method was developed but a technical problem came out which was animation will not end the loop, once the dialog came out the app will crush. The situation was that if we set the moving block separately, the animation goes as good as we designed for the first place. However, if we win the game, the disigned dialog will come out, but the reality was that the dialog did come out but the page kept flashing and after a while the app just crushed.
 ### Plan
-We've discussed, we decided that we do it on two ways. I'll do it on the basis of the method we had, and he will break the original move into pieces and do it part by part as time goes.
+We've discussed, we decided that we do it on two ways. I'll do it on the basis of the method we had, and he will break the original move into pieces and do it part by part as time goes. Because one of our classmates had done a animation on Android before, we would ask him for some adivce and combine it with the code we have now, might can come up with a solution.
 
 ## Team member 17205960 Ma Ting
 ### Done
