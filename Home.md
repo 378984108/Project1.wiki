@@ -1,3 +1,17 @@
+# Weekly Report of Week11
+## Team member 17205937 Guo Boxuan
+### Done & Problem
+In the last week, a new animation method was developed but a technical problem came out which was animation will not end the loop, once the dialog came out the app will crush.
+### Plan
+We've discussed, we decided that we do it on two ways. I'll do it on the basis of the method we had, and he will break the original move into pieces and do it part by part as time goes.
+
+## Team member 17205960 Ma Ting
+### Done
+We developed the score board which can caculate the score and store the socre inside the database. Now score board is achieved and the game is more competitve.
+
+### Plan
+I will try to break the slide movement into parts. In my opinion, if I can make the moving into parts and the parts can transmit in a few milliseconds so that we can make it looks like an animation.
+
 # Weekly Report of Week10
 week10 is holiday and we all have holiday plan so we do not have time to do this project.
 ### Plan
