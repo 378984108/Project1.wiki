@@ -1,3 +1,16 @@
+#Weekly Report of Week12
+## Team member 17205937 Guo Boxuan
+### Done & Problem
+Last week we put most of our attention on the animation. I tried modify the method that I wrote but the truth is nothing changed. In normal circumstances, the translation method of canvas can achieve the animation and it did, but it was not what we wanted. If the calling of translation mehtod is separate and has a unchangable value, it can animate as we designed. Once we call it inside another method or function the animation was gone. If it is called inside the movement method, it would even crush which made me feel like hands tied.
+
+## Team member 17205960 Ma Ting
+### Done
+In the last week, I tried to break the movement of blocks aparts and refresh the page a few times in a few seconds, but it came out as if nothing happened. We want to make some animation, because the game needs it, if there is no animation, it's quite hard to understand the rule of this game and hard to tell is new one or the original one.
+
+###Plan
+We will try our best to make animation but if we can't we will do as the advice that was given in report meeting, use pic of text to help gamer understand.
+
+
 # Weekly Report of Week11
 ## Team member 17205937 Guo Boxuan
 ### Done & Problem
