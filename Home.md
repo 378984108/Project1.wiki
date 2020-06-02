@@ -1,7 +1,15 @@
-#Weekly report of Week13
-##Team member 17205937 GuoBoxuan
+# Weekly Report of Week13
+## Team member 17205937 Guo Boxuan
+### Done & Problem
+Last week, My work is to draw some new pictures for blocks that first time appear in the diagram. That include merged blocks and new come out blocks. Also I improved our user interface, I made a main menu at the begin of the game, also add "score" in front of our score Textview.
 
+## Team member 17205960 Ma Ting
+### Done & Problem
+Last week, my work is to follow the teacher's advice, my groupmate draw some new pictures and I made them can be show when blocks are first time come out. For example, if there are 2 "2"blocks merged, the new "4" block will have a teg "merged" on it. Also a "new" tag will be show on the new blocks.
+But the problem is that when users slide the screen but the operation did not change the diagram, all tegs before will disappear. This is because our program think there are nothing new in that operation.
 
+### plan
+We plan to finish our project this week, hand in our project on github.
 
 
 
